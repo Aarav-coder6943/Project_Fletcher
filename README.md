@@ -228,3 +228,7 @@ turns go to `generativelanguage.googleapis.com` and nowhere else.
    them, and nothing syncs between devices.
 5. **Security headers ship for Netlify only.** Other hosts must apply the same headers themselves.
 6. **The examiner asks one question per turn by design** — no multi-part or audio-question delivery.
+
+---
+
+**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue â€” I'd love to hear it.
