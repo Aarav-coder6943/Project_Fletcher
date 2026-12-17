@@ -9,6 +9,11 @@ API keys you enter yourself in the UI. Multiple keys rotate automatically when o
 
 ---
 
+
+## Screenshots
+
+![FLETCHER - viva examination interface](docs/screenshots/project_fletcher.png)
+
 ## Quick start
 
 **Option A — double-click**
